@@ -57,7 +57,7 @@
 
 ---
 
-### 🛡️ OPERATING CAPABILITIE1S (TECH STACK) 
+### 🛡️ OPERATING CAPABILITIES (TECH STACK) 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nestjs,nodejs,mongodb,postgres,py,pytorch,cpp,linux,docker,aws,git&theme=dark" />
 </div>
