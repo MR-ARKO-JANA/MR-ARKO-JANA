@@ -10,7 +10,7 @@
 
 ---
 
-## 🛰️ SYSTEM DIAGNOSTICs (About Me)
+## 🛰️ SYSTEM DIAGNOSTIC (About Me)
 
 <table border="0">
   <tr>
