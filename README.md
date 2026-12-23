@@ -64,7 +64,7 @@
 
 ---
 
-### 📊 REAL-TIME SYSTEM METRIC
+### 📊 REAL-TIME SYSTEM METRICS
 <div align="center">
   <table border="0">
     <tr>
